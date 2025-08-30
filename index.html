@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chessboard in Tailwind</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://kit.fontawesome.com/517e7219de.js" crossorigin="anonymous"></script>
+</head>
+
+<body class="flex items-center justify-center min-h-screen bg-gray-200">
+
+  <!-- Chessboard -->
+  <div class="grid grid-cols-8 aspect-square w-full max-w-[480px] border-4 border-gray-700">
+
+    <!-- Generate 64 squares -->
+    <!-- Row 1 -->
+    <div class="flex items-center justify-center bg-green-700 text-4xl">♜</div>
+    <div class="flex items-center justify-center bg-green-200 text-4xl">♞</div>
+    <div class="flex items-center justify-center bg-green-700 text-4xl">♝</div>
+    <div class="flex items-center justify-center bg-green-200 text-4xl">♛</div>
+    <div class="flex items-center justify-center bg-green-700 text-4xl">♚</div>
+    <div class="flex items-center justify-center bg-green-200 text-4xl">♝</div>
+    <div class="flex items-center justify-center bg-green-700 text-4xl">♞</div>
+    <div class="flex items-center justify-center bg-green-200 text-4xl">♜</div>
+
+    <!-- Row 2 -->
+    <div class="flex items-center justify-center bg-green-200 text-2xl">
+      <i class="fa-solid fa-chess-pawn"></i></div>
+    <div class="flex items-center justify-center bg-green-700 text-4xl">♛</div>
+    <div class="flex items-center justify-center bg-green-200 text-4xl">♜</div>
+    <div class="flex items-center justify-center bg-green-700 text-4xl">♜</div>
+    <div class="flex items-center justify-center bg-green-200 text-4xl">♝</div>
+    <div class="flex items-center justify-center bg-green-700 text-2xl">
+      <i class="fa-solid fa-chess-pawn"></i>
+    </div>
+    <div class="flex items-center justify-center bg-green-200 text-4xl">♛</div>
+    <div class="flex items-center justify-center bg-green-700 text-2xl">
+      <i class="fa-solid fa-chess-pawn"></i>
+    </div>
+
+    <!-- Empty squares (rows 3–6) -->
+    <!-- Row 3 -->
+    <div class="bg-green-700 flex items-center justify-center text-2xl text-green-700">1</div>
+    <div class="bg-green-200"></div>
+    <div class="bg-green-700"></div>
+    <div class="bg-green-200"></div>
+    <div class="bg-green-700"></div>
+    <div class="bg-green-200"></div>
+    <div class="bg-green-700"></div>
+    <div class="bg-green-200"></div>
+
+    <!-- Row 4 -->
+    <div class="bg-green-200 flex items-center justify-center text-2xl text-green-200">1</div>
+    <div class="bg-green-700"></div>
+    <div class="bg-green-200"></div>
+    <div class="bg-green-700"></div>
+    <div class="bg-green-200"></div>
+    <div class="bg-green-700"></div>
+    <div class="bg-green-200"></div>
+    <div class="bg-green-700"></div>
+
+    <!-- Row 5 -->
+    <div class="bg-green-700 flex items-center justify-center text-2xl text-green-700">1</div>
+    <div class="bg-green-200"></div>
+    <div class="bg-green-700"></div>
+    <div class="bg-green-200"></div>
+    <div class="bg-green-700"></div>
+    <div class="bg-green-200"></div>
+    <div class="bg-green-700"></div>
+    <div class="bg-green-200"></div>
+
+    <!-- Row 6 -->
+    <div class="bg-green-200 flex items-center justify-center text-2xl text-green-200">1</div>
+    <div class="bg-green-700"></div>
+    <div class="bg-green-200"></div>
+    <div class="bg-green-700"></div>
+    <div class="bg-green-200"></div>
+    <div class="bg-green-700"></div>
+    <div class="bg-green-200"></div>
+    <div class="bg-green-700"></div>
+
+    <!-- Row 7 -->
+    <div class="flex items-center justify-center bg-green-700 text-4xl text-white">
+      <div class="drop-shadow-[7px_7px_4px_rgba(0,0,0,0.7)]">♛</div>
+    </div>
+    <div class="flex items-center justify-center bg-green-200 text-2xl text-white">
+      <div class="drop-shadow-[7px_7px_4px_rgba(0,0,0,0.7)] text-white">
+        <i class="fa-solid fa-chess-pawn"></i>
+      </div>
+    </div>
+    <div class="flex items-center justify-center bg-green-700 text-4xl text-white">
+      <div class="drop-shadow-[7px_7px_4px_rgba(0,0,0,0.7)]">♚</div>
+    </div>
+    <div class="flex items-center justify-center bg-green-200 text-4xl text-white">
+      <div class="drop-shadow-[7px_7px_4px_rgba(0,0,0,0.7)]">♜</div>
+    </div>
+    <div class="flex items-center justify-center bg-green-700 text-4xl text-white">
+      <div class="drop-shadow-[7px_7px_4px_rgba(0,0,0,0.7)]">♝</div>
+    </div>
+    <div class="flex items-center justify-center bg-green-200 text-4xl text-white">
+      <div class="drop-shadow-[7px_7px_4px_rgba(0,0,0,0.7)]">♛</div>
+    </div>
+    <div class="flex items-center justify-center bg-green-700 text-4xl text-white">
+      <div class="drop-shadow-[7px_7px_4px_rgba(0,0,0,0.7)]">♞</div>
+    </div>
+    <div class="flex items-center justify-center bg-green-200 text-2xl text-white">
+      <div class="drop-shadow-[7px_7px_4px_rgba(0,0,0,0.7)]">
+        <i class="fa-solid fa-chess-pawn"></i>
+      </div>
+    </div>
+
+    <!-- Row 8 -->
+    <div class="flex items-center justify-center bg-green-200 text-2xl text-white">
+      <div class="drop-shadow-[7px_7px_4px_rgba(0,0,0,0.7)]">
+        <i class="fa-solid fa-chess-pawn"></i>
+      </div>
+    </div>
+    <div class="flex items-center justify-center bg-green-700 text-4xl text-white">
+      <div class="drop-shadow-[7px_7px_4px_rgba(0,0,0,0.7)] text-white">♞</div>
+    </div>
+    <div class="flex items-center justify-center bg-green-200 text-4xl text-white">
+      <div class="drop-shadow-[7px_7px_4px_rgba(0,0,0,0.7)]">♚</div>
+    </div>
+    <div class="flex items-center justify-center bg-green-700 text-4xl text-white">
+      <div class="drop-shadow-[7px_7px_4px_rgba(0,0,0,0.7)]">♝</div>
+    </div>
+    <div class="flex items-center justify-center bg-green-200 text-4xl text-white">
+      <div class="drop-shadow-[7px_7px_4px_rgba(0,0,0,0.7)]">♜</div>
+    </div>
+    <div class="flex items-center justify-center bg-green-700 text-2xl text-white">
+      <div class="drop-shadow-[7px_7px_4px_rgba(0,0,0,0.7)]">
+        <i class="fa-solid fa-chess-pawn"></i>
+      </div>
+    </div>
+    <div class="flex items-center justify-center bg-green-200 text-4xl text-white">
+      <div class="drop-shadow-[7px_7px_4px_rgba(0,0,0,0.7)]">♛</div>
+    </div>
+    <div class="flex items-center justify-center bg-green-700 text-4xl text-white">
+      <div class="drop-shadow-[7px_7px_4px_rgba(0,0,0,0.7)]">♞</div>
+    </div>
+
+  </div>
+
+</body>
+
+</html>
